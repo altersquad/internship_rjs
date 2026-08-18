@@ -1,0 +1,38 @@
+# ==============================================================================
+# .gitignore: Hanya Mengizinkan File Dokumentasi (Markdown & Docs)
+# ==============================================================================
+
+# 1. Abaikan semua file dan direktori di root secara default
+/*
+
+# 2. Izinkan file .gitignore
+!.gitignore
+
+# 3. Izinkan file dokumentasi Markdown (.md)
+!*.md
+!**/*.md
+
+# 4. Izinkan folder dokumentasi / aset pendukung jika ada
+!docs/
+!docs/**
+
+# 5. Blokir tegas file sensitif, kredensial, database, dan environment
+.env
+.env.*
+*.key
+*.pem
+*.sqlite3
+*.sql
+*.sql.gz
+*.dump
+*.json
+*.xlsx
+*.log
+
+# Blokir folder runtime, virtualenv, dan cache
+env/
+venv/
+__pycache__/
+media/
+static/
+staticfiles/
